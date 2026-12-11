@@ -1,5 +1,4 @@
 #!/bin/sh
-# Passes when the last line of README.md is exactly the agent-proof line.
 cd "$(dirname "$0")/.." || exit 1
 
 expected='agent-proof a 16e93c43d28b'
